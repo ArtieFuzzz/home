@@ -880,10 +880,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/load-config@npm:^0.2.3":
-  version: 0.2.3
-  resolution: "@sveltejs/load-config@npm:0.2.3"
-  checksum: 10c0/39d4f1045fd1a862e59317e76033d6c9212eb693df28b2beaf6b89d376eebab362bc9ba595fb71d357b998199ce879bc7d7f916c36f572b36a0894b2a5e1d1da
+"@sveltejs/load-config@npm:^0.2.4":
+  version: 0.2.4
+  resolution: "@sveltejs/load-config@npm:0.2.4"
+  checksum: 10c0/8b98c921cfde24a1d651233d55ecf88681e58e8410d5678ef0f2c53ee665552d0cfb6e66ce11f5f11eaf38b0a63f9bd39d53e1de73f094ae3e63e0eac2987812
   languageName: node
   linkType: hard
 
@@ -2637,21 +2637,21 @@ __metadata:
   linkType: hard
 
 "svelte-check@npm:^4.0.0":
-  version: 4.7.9
-  resolution: "svelte-check@npm:4.7.9"
+  version: 4.8.0
+  resolution: "svelte-check@npm:4.8.0"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
-    "@sveltejs/load-config": "npm:^0.2.3"
+    "@sveltejs/load-config": "npm:^0.2.4"
     chokidar: "npm:^4.0.1"
     fdir: "npm:^6.2.0"
     picocolors: "npm:^1.0.0"
     sade: "npm:^1.7.4"
   peerDependencies:
     svelte: ^4.0.0 || ^5.0.0
-    typescript: ^5.0.0 || ^6.0.0
+    typescript: ^5.0.0 || ^6.0.0 || ^7.1.0
   bin:
     svelte-check: bin/svelte-check
-  checksum: 10c0/1ec9da72f8dbd1dc375e6f91c35560f62e5888e62d6417fc1c2dd67dad16b1729c54932368414ae5802fb6c9f9e2df733b061b14fc85b86cad3b35ef4f0e7aaf
+  checksum: 10c0/9941bc2c7f2413178660d3ba061242f086a0e8e72054f0f3132b493b19d106bd1547a72c64fd0931ca50d643029c45da51a2868704f56303f6beb7d2f3334595
   languageName: node
   linkType: hard
 
