@@ -2637,8 +2637,8 @@ __metadata:
   linkType: hard
 
 "svelte-check@npm:^4.0.0":
-  version: 4.8.0
-  resolution: "svelte-check@npm:4.8.0"
+  version: 4.8.1
+  resolution: "svelte-check@npm:4.8.1"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
     "@sveltejs/load-config": "npm:^0.2.4"
@@ -2651,13 +2651,13 @@ __metadata:
     typescript: ^5.0.0 || ^6.0.0 || ^7.1.0
   bin:
     svelte-check: bin/svelte-check
-  checksum: 10c0/9941bc2c7f2413178660d3ba061242f086a0e8e72054f0f3132b493b19d106bd1547a72c64fd0931ca50d643029c45da51a2868704f56303f6beb7d2f3334595
+  checksum: 10c0/ea59acaa74cfa47c9b00d6f5be301f9bec478f08ce9e69f5dc14d4226f40a8e08e2e83a50e6e4221bbaaa44ee23725bd2bd89919358accfe42e2b98330e256f2
   languageName: node
   linkType: hard
 
 "svelte@npm:^5.0.0":
-  version: 5.61.0
-  resolution: "svelte@npm:5.61.0"
+  version: 5.61.1
+  resolution: "svelte@npm:5.61.1"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -2674,7 +2674,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c0/3fc36bcecf3bac21e8b2d89841409105a3c22431ec224adaaec37496d53dc854a2f1d2435a1a80c0a96dcf877e600c0f7bd5ef0d200970e4a10c14b666a7b59f
+  checksum: 10c0/f96550719feb17142e2a870d12cb9963b428bbc2333685f0c66299a06da3a5700bc5a202904a33acd8d32518bf19805747b4223e0dc39ed73064e781aa59c1a1
   languageName: node
   linkType: hard
 
