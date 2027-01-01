@@ -2635,8 +2635,8 @@ __metadata:
   linkType: hard
 
 "svelte@npm:^5.0.0":
-  version: 5.63.1
-  resolution: "svelte@npm:5.63.1"
+  version: 5.64.0
+  resolution: "svelte@npm:5.64.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -2650,7 +2650,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c0/996d644faa1a4857fb43effbecb92c3a641edd99f1e9786715db61112f86db641dd9a10c2f288bf3278a42ed21f12b84c330ef658a7ce37a5e9f9e5c6e3fe549
+  checksum: 10c0/64565c9e97098e02333e562b9119834358b15927945b11f627d02680ed168d4e66e7531c74f7c43c08788febadecec3d609b013dce1c2421a0524129a8dcf906
   languageName: node
   linkType: hard
 
